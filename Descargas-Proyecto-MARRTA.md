@@ -20,5 +20,5 @@ Para más información se irán subiendo **vídeo-tutoriales** en esta direcció
 
 - <img src="https://github.com/risk-marrta/MARRTA/blob/main/assets/images/3.%20modelo.png" alt="Windows icon" width="64" style="vertical-align:middle; margin-right:8px;"> [MARRTA - Modelo de errores y fallos potenciales (v2.1) - para usar con software MARRTA](https://github.com/risk-marrta/marrta-modelos-de-riesgo/releases/latest) — Modelo en fichero .pdb para usar con MARRTA.
 
-- <img src="https://raw.githubusercontent.com/risk-marrta/MARRTA/main/assets/images/4.%20SOFTWARE.jpg" alt="Software MARRTA" width="64" style="vertical-align:middle; margin-right:8px;"> [Software MARRTA (v2.1.0) para análisis de riesgo — Versión Windows](https://github.com/risk-marrta/MARRTA/releases/latest) — Página de la última versión.
+- <img src="https://raw.githubusercontent.com/risk-marrta/MARRTA/main/assets/images/4.%20SOFTWARE.jpg" alt="Software MARRTA" width="64" style="vertical-align:middle; margin-right:8px;"> [Software MARRTA (v2.1.0) para análisis de riesgo — Versión Windows (10/11) y MacOS (Intel)](https://github.com/risk-marrta/MARRTA/releases/latest) — Página de la última versión.
 
